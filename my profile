@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+      <meta charset = "UTF=8">
+      <meta name="description" content="portfolio">
+      <meta name="keywords" content="photographer">
+      <meta name="author" content="Nilesh">
+      <meta name="viewpoint" content="width= device-width">
+      <style>
+    body {
+      font-size: 20px; 
+    }
+    h1, h2, h3 {
+      font-family: "Buy more",Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+     <table border="0" width="100%" cellspacing="0" cellpadding=10">
+     <tr><td width="20%" align="center">
+     <h1>
+      What we do in LIFE, echoes till ETERNITY <hr>
+           </table>
+   <table border="0" width="100%" cellspacing="0" cellpadding=10">
+    <tr><td width="20%" align="center">                                      
+                <h2>Nilesh Gupta</h2>
+<p>Hello! I am Nilesh Gupta. I am from Siddharthnagar (UP) <br>
+   I completed my 12th from Little Flower School.<br>
+   I am currently pursuing B.Tech from KIET group of Institution, Ghaziabad.</p>
+   
+       
+    </table>
+
+<hr>
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>Football ★★★★☆</li>
+        <li>Football ★★★★☆</li>
+        <li>Travelling ★★★☆☆</li>
+    </ul>  
+   <hr>
+   <h2>My Dream</h2>
+   <ul><p>&nbsp&nbsp&nbsp
+ My dream is to become an <b>architect</b> who designs spaces that blend technology, creativity, and human connection. With my background in <b>IT engineering,</b> I aspire to bring <b>innovation</b> and <b>modern solutions</b> into architectural design, creating structures that are not only functional but also <b>aesthetically inspiring</b>.</p>
+ 
+      &nbsp&nbsp&nbsp                                My love for <b>drawing</b> and<b> photography</b> shapes the way I see the <b>world—capturing </b>details, symmetry, and emotions in everyday surroundings. I want to carry this <b>artistic vision</b> into <b>architecture,</b> where I can design environments that tell stories, spark <b>imagination,</b> and improve lives.
+</p>
+&nbsp&nbsp&nbspUltimately, my dream is to merge my technical skills, <b>creative passions,</b> and thoughtful nature to build spaces that stand as a balance between <b>innovation</b> and <b>art—leaving</b> behind a <b>legacy of meaningful designs.</b></li>
+       
+    </ul>
+    <hr>
+  
+    <h2>Other Info....</h2>
+    <ul>
+    <li>Contact me: 
+            <a href="https://www.instagram.com/_.nilesh._.gupta._?igsh=MTA2amUxMG1mOGU2eA==">Ig</a> </li>
+       
+     <li>Phone no.:- 7082.10.2811...</li>
+     </ul><hr> 
+     <h2>Image here....</h2>
+     <img src= "1737083836890.jpeg" width="650" class="center" alt="image here"><hr>
+     
+       
+     <h2>Video here....</h2>    
+     <video width="600">
+     <source src= "hii.mp4" type="video/mp4"> </video>
+      
+       
+       <hr> 
+     <table border="10" width="100%" cellspacing="10" cellpadding=10">
+     <tr>
+     <th width="20%" align="center">Name</th>
+     <th>Section</th><th>Department</th></tr>
+     <tr>
+     <th rowspan="3">Nilesh Gupta</th><th>B</th><th>IT</th></tr><hr>             <tr>      <th>C</th><th>DSA</th></tr></table><hr>  
+                    
+</body>
+</html>
+          
